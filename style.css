@@ -53,7 +53,7 @@ h2 {
     color: darkgreen;
 }
 button:hover {
-    background-color: dimgray;
+    background-color: rgb(125, 112, 112);
     color: white;
     transform: scale(1.05);
     transition: 0.3s;
